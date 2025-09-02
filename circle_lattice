@@ -1,0 +1,16 @@
+import matplotlib.pyplot as plt
+import numpy as np
+
+# Circle Lattice – grid of circles with varying sizes and colors
+rows, cols = 12, 12
+fig, ax = plt.subplots(figsize=(6,6))
+
+for i in range(rows):
+    for j in range(cols):
+        r = np.random.rand() * 0.4
+        circle = plt.Circle((i, j), r, color=np.random.rand(3,))
+        ax.add_patch(circle)
+
+ax.set_aspect("equal")
+ax.axis("off")
+plt.show()
